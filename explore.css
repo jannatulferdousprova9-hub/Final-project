@@ -1,0 +1,43 @@
+#birthday{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    justify-content:center;
+   }
+
+#wedding{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    justify-content:center;}  
+    
+ #corporate{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    justify-content:center;}  
+    
+ #culture{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:15px;
+    justify-content:center;} 
+    
+ #music{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    justify-content:center;}
+
+ #graduation{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    justify-content:center;}  
+    
+    a:hover{background-color:white;}
+
+header{position: sticky;
+top: 0;
+z-index:1000;
+background-color: bisque;}

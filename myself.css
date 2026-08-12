@@ -1,0 +1,12 @@
+#myself{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 40px;
+    justify-content: center;
+}
+a:hover{background-color: white;}
+
+header{position: sticky;
+top: 0;
+z-index:1000;
+background-color: bisque;}

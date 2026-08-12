@@ -1,0 +1,38 @@
+body {
+    background-color: bisque;
+    text-align: center;
+    font-family: Arial;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#bookingForm {
+    display: none;
+    background-color: white;
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+
+input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+}
+a:hover{background-color: aliceblue;}
+
+header{position: sticky;
+top: 0;
+z-index:1000;
+background-color: bisque;}
+

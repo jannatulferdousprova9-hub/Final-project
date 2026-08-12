@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box{
+    background-color:bisque;
+    width: 300px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+input{
+    width: 90%;
+    padding: 15px;
+    margin: 10px 0;
+    border:2px solid black;
+    border-radius:10px;
+}
+button{
+    width: 98%;
+    padding:15px;
+    margin-top: 10px;
+    background-color:black;
+    color: bisque;
+    border: none;
+    border-radius:8px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #444;
+}
+
+#message{
+    color: red;
+}
+
+   
+

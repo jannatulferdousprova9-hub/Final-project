@@ -1,0 +1,49 @@
+#basic{display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    justify-content: center;}
+
+    #average{display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    justify-content: center;}
+
+
+    #premium{display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    justify-content: center;}
+
+
+
+    #basic1{display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    justify-content: center;}
+
+
+    #average1{display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    justify-content: center;}
+
+    #premium1{display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    justify-content: center;}
+
+
+
+    button{width: 100%;
+background-color: brown;
+color: bisque;
+padding: 5px;
+font-size: 10px;
+border: none;}
+
+a:hover{background-color:white;}
+
+header{position: sticky;
+top: 0;
+z-index:1000;
+background-color: bisque;}

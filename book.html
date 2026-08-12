@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Elegant Events</title>
+    <link rel="stylesheet" href="book.css">
+</head>
+<body background="./final background.png">
+    <header style="background-color: bisque;border-radius:20px;border: solid black;">
+            <div style="display: flex; justify-content:left; gap: 10px;padding-top:15px;padding-left: 50px;">
+            <img style="width: 70px; height: 70px;border-radius: 50px; border:solid black;" src="./logo2.png" alt="">
+            <h1 style="font-style: italic;">Elegant Event</h1>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:40px; padding-right:50px;padding-bottom: 10px;">
+<a href="project.html" style="color:black; font-size:14px;">Home</a>
+<a href="explore.html" style="color:black; font-size:14px;">Explore</a>
+<a href="package.html" style="color:black; font-size:14px;">Package</a>
+<a href="index.html" style="color:black; font-size:14px;">Log out</a>
+
+</div>
+        
+        </header>
+        <br>
+    <button onclick="openBooking()">Book Now</button>
+    </a>
+    <div id="bookingForm">
+        <h2>Book Your Event</h2>
+
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <input type="text" id="event" placeholder="Event Type">
+
+        <button onclick="bookEvent()">Confirm Booking</button>
+        <button onclick="closeBooking()">Cancel</button>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="book.js"></script>
+</body>
+</html>
